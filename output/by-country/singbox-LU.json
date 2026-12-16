@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - xiaohe"
+        "🇱🇺 LU 01 - xiaohe",
+        "🇱🇺 LU 02 - xiaohe",
+        "🇱🇺 LU 03 - xiaohe",
+        "🇱🇺 LU 04 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - xiaohe"
+        "🇱🇺 LU 01 - xiaohe",
+        "🇱🇺 LU 02 - xiaohe",
+        "🇱🇺 LU 03 - xiaohe",
+        "🇱🇺 LU 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
