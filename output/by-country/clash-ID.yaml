@@ -5,20 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - xiaohe
-  type: vmess
-  server: 87.229.48.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 168.110.215.172
+  port: 8443
+  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 168.110.215.172
 - name: 🇮🇩 ID 02 - xiaohe
   type: vmess
-  server: 87.229.48.15
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,8 +30,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇩 ID 03 - xiaohe
   type: vmess
-  server: 87.229.48.17
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,7 +41,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇩 ID 04 - xiaohe
   type: vmess
-  server: 87.229.48.15
+  server: 87.229.48.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -58,19 +60,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.229.48.15
-- name: 🇮🇩 ID 06 - xiaohe
-  type: vmess
-  server: 87.229.48.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 07 - xiaohe
+- name: 🇮🇩 ID 06 - xiaohe
   type: vmess
   server: 87.229.48.17
   port: 1270
@@ -81,10 +72,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 08 - xiaohe
+- name: 🇮🇩 ID 07 - xiaohe
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -92,9 +83,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇩 ID 08 - xiaohe
+  type: vmess
+  server: 87.229.48.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 09 - xiaohe
   type: vmess
-  server: 87.229.48.6
+  server: 87.229.48.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -105,7 +107,7 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 10 - xiaohe
   type: vmess
-  server: 87.229.48.8
+  server: 87.229.48.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -116,18 +118,7 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 11 - xiaohe
   type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 12 - xiaohe
-  type: vmess
-  server: 87.229.48.6
+  server: 87.229.48.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -136,6 +127,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇮🇩 ID 12 - xiaohe
+  type: vmess
+  server: 87.229.48.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇩 ID 13 - xiaohe
   type: vmess
   server: 87.229.48.6
@@ -157,7 +159,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇮🇩 ID 15 - xiaohe
   type: vmess
   server: 87.229.48.6
@@ -168,7 +170,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
